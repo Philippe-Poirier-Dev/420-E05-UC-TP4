@@ -32,7 +32,8 @@ Defender for Storage a été activé sur le compte de stockage `cwpppp` seulemen
 
 Pendant la configuration, le fournisseur de ressources `Microsoft.EventGrid` n’était pas enregistré dans l’abonnement. Il a été enregistré avec la commande `az provider register --namespace Microsoft.EventGrid`. Le portail imposait un minimum de 10 Go pour la limite, alors que le laboratoire demandait 1 Go. La valeur de 1 Go a donc été configurée par l’API REST et vérifiée dans la réponse : `capGBPerMonth = 1` et `isEnabled = true`.
 
-![Pasted image 20261201200839.png]
+<img width="900" height="460" alt="Pasted image 20261201200839" src="https://github.com/user-attachments/assets/fff4dd20-8448-443b-8418-97e30bd6dd92" />
+
 
 ### Q2 – Choix de la portée de protection
 
