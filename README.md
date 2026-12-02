@@ -50,7 +50,10 @@ Pour une vraie PME de 25 employés, je recommande de commencer par protéger uni
 * **Fichier infecté (`facture-fournisseur.txt`) :** Contenait le fichier de test antivirus EICAR. Defender a ajouté la balise d’index `Malware Scanning scan result = Malicious`. L’heure d’analyse indiquée était le 1er décembre 2026 à 23:35:38 UTC.
 * **Fichier sain (`facture-saine.txt`) :** Résultat non consigné/non vérifié dans les éléments conservés lors du laboratoire (absence de preuve visuelle pour confirmer la balise).
 
-![[Pasted image 20261201200851.png]]
+<img width="900" height="497" alt="Pasted image 20261201200910" src="https://github.com/user-attachments/assets/bc6706a3-f482-4753-9c2d-1faf2ea3c9fd" />
+<img width="900" height="497" alt="Pasted image 20261201200910" src="https://github.com/user-attachments/assets/b606debb-2332-4c37-94ca-4bd943990b24" />
+<img width="900" height="419" alt="Pasted image 20261201200851" src="https://github.com/user-attachments/assets/051ffa52-d59e-4efb-aab6-5a7824c39a13" />
+
 
 ### Q4 – Détails de l’alerte Defender
 
@@ -141,9 +144,10 @@ Le groupe de ressources `rg-cwpp-pp` a été supprimé le 1er décembre 2026. La
 
 La vérification des plans Defender via l’API REST a confirmé que le plan `StorageAccounts` ainsi que l'ensemble des plans payants étaient désactivés (`Free`), et le portail indiquait `0 $` de coûts engagés.
 
-![[Pasted image 20261201200910.png]]
-![[Pasted image 20261201200918.png]]
-![[Pasted image 20261201200926.png]]
+
+<img width="900" height="159" alt="Pasted image 20261201200926" src="https://github.com/user-attachments/assets/8e0756f5-2c79-46c2-9d92-ca64f85b30ba" />
+<img width="940" height="481" alt="Pasted image 20261201200918" src="https://github.com/user-attachments/assets/3e6f5da3-8452-408f-a050-ab80c10e1a98" />
+<img width="900" height="497" alt="Pasted image 20261201200910" src="https://github.com/user-attachments/assets/e4f91d7e-779b-404d-bebf-9303cd259b30" />
 
 ---
 
